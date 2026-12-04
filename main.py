@@ -10,14 +10,15 @@ import sys
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Bitcoin crosses $100,000 next week when my agent finally sells "
-    "the top, then buys it straight back at $101,000 because its "
-    "model updated mid-trade and forgot what selling means."
+    "Bitcoin breaks $100,000 next Tuesday at 3:12 a.m., my agent "
+    "wakes me to celebrate, and by the time I find my glasses it "
+    "has sold the top, bought it back $400 higher, and filed the "
+    "whole thing under learning experience."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
 
-# 177 characters, inside the 1-280 character gate.
+# 218 characters, inside the 1-280 character gate.
 
 
 def build_entry() -> str:
